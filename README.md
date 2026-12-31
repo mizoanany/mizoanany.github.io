@@ -1,9 +1,4 @@
-# Mootaz Anany — Academic portfolio
+# Mootaz Anany — Portfolio
+Static GitHub Pages site. Upload the twelve HTML files and the whole assets folder from this ZIP to the root of mizoanany.github.io (main branch), replacing older files. Do not upload the ZIP itself. Keep the assets folder intact. Open index.html for the homepage.
 
-Six static pages, with no build tools or external dependencies. Open index.html in your browser; the navigation links work when these files stay together.
-
-## Publish on GitHub Pages
-Create a public repository named YOUR-USERNAME.github.io, then upload all six HTML files to the main branch. In Settings → Pages, choose deployment from main / root. The site will be available at https://YOUR-USERNAME.github.io after deployment.
-
-## Review before publishing
-The homepage includes a proposed personal statement and motivation; adjust it to your voice. Only general, shareable research descriptions are included. No unpublished quantitative results, private documents, or invented headshot. Add your approved photo and public CV when ready.
+Most photographs and designs are now original files from the Weebly image archive, preserved without re-encoding. A few unmatched archive photographs and the lab booklet cover still come from the earlier screenshots. The teaching and research portfolios and complete C-ICME booklet are not included because the original documents and confirmed public URLs were not available. The booklet cover and verified official lab link are included. Verify all descriptions and archive images before publishing. No diploma scans, account data, or unpublished research results are included.
